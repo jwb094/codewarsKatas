@@ -1,2 +1,1 @@
-getAge = (inputString) => inputString.replace(/\D/g,'');
-
+getAge = (inputString) => Number(inputString.replace(/\D/g,''));
