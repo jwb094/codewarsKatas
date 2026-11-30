@@ -6,9 +6,18 @@
 
 function uefaEuro2016(teams, scores){
   // your code...
-  let [homeTeam,AwayTeam] = teams;
+  let [homeTeam,awayTeam] = teams;
   let [homeTeamScore,AwayTeamScore] = scores;
-  return homeTeamScore > AwayTeamScore ? 
-    `At ${homeTeam} - ${AwayTeam} match, ${homeTeam} won!` :
-`At ${homeTeam} - ${AwayTeam} match, ${AwayTeam} won!`
+  const matchInfo = `At match ${homeTeam} - ${awayTeam}`;
+  
+  if(homeTeamScore > AwayTeamScore) {
+    return  `${matchInfo}, ${homeTeam} won!`;
+  }
+  if(AwayTeamScore > homeTeamScore) {
+    return  `${matchInfo}, ${awayTeam} won!`;
+  }
+    if(AwayTeamScore === homeTeamScore) {
+    return  `${matchInfo}, teams played draw.`;
+  }
+  
 }
